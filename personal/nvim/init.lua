@@ -90,13 +90,6 @@ require("lazy").setup({
 		end,
 	},
 
-	-- Other Colorschemes
-	{ "catppuccin/nvim", name = "catppuccin" },
-	{ "folke/tokyonight.nvim" },
-	{ "rebelot/kanagawa.nvim" },
-	{ "rose-pine/neovim", name = "rose-pine" },
-	{ "sainnhe/everforest" },
-
 	-- Lualine (Status Bar) setup
 	{
 		"nvim-lualine/lualine.nvim",
@@ -137,10 +130,6 @@ require("lazy").setup({
 		},
 	},
 
-	-- Grug Far (Global Find-and-Replace) setup
-	-- No cmd/event needed for lazy loading, since grug-far defers its own requires internally
-	{ "MagicDuck/grug-far.nvim", opts = {} },
-
 	-- Gitsigns setup
 	{
 		"lewis6991/gitsigns.nvim",
@@ -175,13 +164,6 @@ require("lazy").setup({
 	{
 		"okuuva/auto-save.nvim",
 		event = { "InsertLeave", "TextChanged" },
-		config = true,
-	},
-
-	-- Sort setup
-	{
-		"sQVe/sort.nvim",
-		cmd = "Sort",
 		config = true,
 	},
 
